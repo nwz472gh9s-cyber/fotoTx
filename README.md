@@ -4,6 +4,7 @@
 
 - ≥35 εβδομάδες: AAP 2022 (Kemper et al., Pediatrics 2022;150:e2022058859), Supplemental Tables 1–4.
 - <35 εβδομάδες: Maisels et al., J Perinatol 2012;32:660–664, Table 1.
+- Εναλλακτικά: NICE CG98 (Jaundice in newborn babies under 28 days), όρια από το επίσημο Excel "treatment threshold graphs".
 
 Οι πηγές και η μέθοδος αναφέρονται μέσα στη σελίδα.
 

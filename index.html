@@ -78,6 +78,11 @@
   <div class="two">
   <div class="colL">
   <form class="card" id="f" autocomplete="off" onsubmit="return false">
+    <label>Οδηγία</label>
+    <div class="seg" id="guideSeg" style="margin-bottom:10px">
+      <button type="button" data-v="aap" aria-pressed="true">AAP 2022 · Maisels</button>
+      <button type="button" data-v="nice" aria-pressed="false">NICE CG98</button>
+    </div>
     <div class="row">
       <div><label for="gaw">Ηλικία κύησης (εβδ.)</label><input type="number" id="gaw" min="22" max="44" step="1" inputmode="numeric" placeholder="π.χ. 38"></div>
       <div><label for="gad">+ ημέρες</label><input type="number" id="gad" min="0" max="6" step="1" inputmode="numeric" placeholder="0"></div>
@@ -113,7 +118,7 @@
       </div></div>
     </div>
 
-    <h3>Παράγοντες κινδύνου νευροτοξικότητας</h3>
+    <h3 id="rfHead">Παράγοντες κινδύνου νευροτοξικότητας</h3>
     <div class="chk" id="rfAAP">
       <label><input type="checkbox" id="rAlb"> Αλβουμίνη &lt;3.0 g/dL</label>
       <label><input type="checkbox" id="rIso"> <span>Ασυμβατότητα ομάδας αίματος ή Rh μητέρας-νεογνού <b>με θετική άμεση Coombs</b></span></label>
@@ -131,8 +136,8 @@
     </div>
 
     <details style="margin-top:12px">
-      <summary>Αλβουμίνη και προηγούμενη μέτρηση</summary>
-      <div class="row">
+      <summary id="extraSum">Αλβουμίνη και προηγούμενη μέτρηση</summary>
+      <div class="row" id="albRow">
         <div><label for="alb">Αλβουμίνη (g/dL)</label><input type="number" id="alb" min="0.5" max="6" step="0.1" inputmode="decimal" placeholder="προαιρετικό"></div>
       </div>
       <div class="row">
@@ -191,6 +196,7 @@
       <summary>Μέθοδος</summary>
       <p><b>≥35 εβδομάδες.</b> Οι τιμές είναι οι ωριαίοι πίνακες 1–4 του Supplemental Information της AAP 2022 (ώρα 1 έως ημέρα 14). Ηλικία σε συμπληρωμένες ώρες, όπως στους πίνακες. ΗΚ ≥40 εβδ. χρησιμοποιεί τη στήλη 40 (χωρίς παράγοντες) ή 38 (με παράγοντες). Όριο κλιμάκωσης φροντίδας = όριο αφαιμαξομετάγγισης − 2 mg/dL. Για την αφαιμαξομετάγγιση ισχύει ο πίνακας με παράγοντες κινδύνου και όταν η TSB ανεβαίνει παρά τη φωτοθεραπεία (KAS 17). Η σύσταση παρακολούθησης κάτω από το όριο ακολουθεί το Fig 7 και ισχύει μόνο μετά τις 12 ώρες ζωής για νεογνά που δεν έχουν λάβει φωτοθεραπεία. Λόγος χολερυθρίνης/αλβουμίνης (mg/dL ÷ g/dL) για εξέταση αφαιμαξομετάγγισης: ≥8.0 (≥38 εβδ. χωρίς παράγοντες), ≥7.2 (≥38 εβδ. με παράγοντες ή 35–37 εβδ. χωρίς), ≥6.8 (35–37 εβδ. με παράγοντες).</p>
       <p><b>&lt;35 εβδομάδες.</b> Πίνακας 1 των Maisels και συν. 2012, με εύρος τιμών ανά ηλικία κύησης. Το κατώτερο όριο του εύρους ισχύει για νεογνά με αυξημένο κίνδυνο. Για τη φωτοθεραπεία χρησιμοποιείται η PMA (π.χ. νεογνό 29 0/7 εβδ. στις 7 ημέρες παίρνει το όριο των 30 0/7). Τα όρια αφαιμαξομετάγγισης αφορούν νεογνά σε εντατική φωτοθεραπεία με TSB που συνεχίζει να ανεβαίνει.</p>
+      <p><b>NICE CG98.</b> Τα όρια βγαίνουν από το επίσημο αρχείο Excel της NICE (treatment threshold graphs). ≥38 εβδ.: ο πίνακας ανά 6 ώρες, με γραμμική παρεμβολή ανάμεσα στις ώρες του πίνακα. 23–37 εβδ.: η φωτοθεραπεία ανεβαίνει γραμμικά από 40 μmol/L στη γέννηση σε (ΗΚ × 10 − 100) μmol/L στις 72 ώρες και μένει σταθερή. Η αφαιμαξομετάγγιση ανεβαίνει από 80 σε (ΗΚ × 10) μmol/L. Η NICE δεν έχει ξεχωριστά όρια για παράγοντες κινδύνου, ούτε λόγο χολερυθρίνης/αλβουμίνης (1.3.5). Το όριο εντατικοποίησης (αφαιμαξομετάγγιση − 50 μmol/L, όχι κάτω από το όριο φωτοθεραπείας) είναι από τη σύσταση 1.4.9. Η NICE το διατυπώνει για ηλικία από 72 ώρες και μετά, η σελίδα το δείχνει σε κάθε ηλικία.</p>
       <p>1 mg/dL = 17.1 μmol/L.</p>
       <table class="t" id="ptTable"></table>
     </details>
@@ -212,7 +218,7 @@
 
   </div>
 
-  <p class="foot">Μη πιστοποιημένο εργαλείο, όχι ιατροτεχνολογικό προϊόν. Δεν αντικαθιστά τις οδηγίες και την κλινική κρίση. v1.2</p>
+  <p class="foot">Μη πιστοποιημένο εργαλείο, όχι ιατροτεχνολογικό προϊόν. Δεν αντικαθιστά τις οδηγίες και την κλινική κρίση. v1.3</p>
 </main>
 <script>
 "use strict";
@@ -228,7 +234,7 @@ const PT = [
 ];
 const MG = 17.1;
 const $ = id => document.getElementById(id);
-const state = { mode: "hours", unit: "mg", win: 4 };
+const state = { mode: "hours", unit: "mg", win: 4, guide: "aap" };
 
 function segInit(id, key, cb) {
   const el = $(id);
@@ -301,15 +307,20 @@ function inputs() {
 function render() {
   const out = $("out");
   const p = inputs();
+  const nice = state.guide === "nice";
   const pre = !isNaN(p.gw) && p.gw < 35;
-  $("rfAAP").classList.toggle("hidden", pre);
-  $("rfPT").classList.toggle("hidden", !pre);
+  $("rfAAP").classList.toggle("hidden", pre || nice);
+  $("rfPT").classList.toggle("hidden", !pre || nice);
+  $("rfHead").classList.toggle("hidden", nice);
+  $("albRow").classList.toggle("hidden", nice);
+  $("extraSum").textContent = nice ? "Προηγούμενη μέτρηση" : "Αλβουμίνη και προηγούμενη μέτρηση";
   if (isNaN(p.gw)) { out.innerHTML = '<p class="note">Συμπλήρωσε ηλικία κύησης, ηλικία και χολερυθρίνη.</p>'; drawEmpty(); return; }
   if (p.gw < 22 || p.gw > 44 || p.gd < 0 || p.gd > 6 || !Number.isInteger(p.gw)) { out.innerHTML = '<p class="err">Ηλικία κύησης: 22–44 εβδομάδες και 0–6 ημέρες.</p>'; drawEmpty(); return; }
   if (p.h && p.h.err) { out.innerHTML = '<p class="err">' + esc(p.h.err) + "</p>"; drawEmpty(); return; }
   if (p.h !== null && p.h < 0) { out.innerHTML = '<p class="err">Η αιμοληψία είναι πριν από τη γέννηση.</p>'; drawEmpty(); return; }
   if (!isNaN(p.tsb) && (p.tsb < 0 || p.tsb > 50)) { out.innerHTML = '<p class="err">Έλεγξε την τιμή και τη μονάδα της χολερυθρίνης.</p>'; drawEmpty(); return; }
-  if (pre) renderPT(p, out); else renderAAP(p, out);
+  if (nice) { if (p.gw < 23) { out.innerHTML = '<p class="err">Η NICE δίνει όρια από 23 εβδομάδες.</p>'; drawEmpty(); return; } renderNICE(p, out); }
+  else if (pre) renderPT(p, out); else renderAAP(p, out);
 }
 
 /* ---------- ≥35 εβδομάδες: AAP 2022 ---------- */
@@ -417,6 +428,64 @@ function renderPT(p, out) {
   drawPT(p, risk, has ? { h: p.h, t: p.tsb } : { h: p.h, t: null });
 }
 
+/* ---------- NICE CG98 (μmol/L) ---------- */
+const NICE38 = { ph: [100, 125, 150, 175, 200, 212, 225, 237, 250, 262, 275, 287, 300, 312, 325, 337, 350], ex: [100, 150, 200, 250, 300, 350, 400, 450] };
+function niceAt(arr, h) { const i = h / 6, j = Math.floor(i); if (j >= arr.length - 1) return arr[arr.length - 1]; return arr[j] + (arr[j + 1] - arr[j]) * (i - j); }
+function niceUm(gw, h) {
+  h = Math.max(0, h);
+  if (gw >= 38) return { ph: niceAt(NICE38.ph, h), ex: niceAt(NICE38.ex, h) };
+  const f = Math.min(h, 72) / 72;
+  return { ph: 40 + (gw * 10 - 100 - 40) * f, ex: 80 + (gw * 10 - 80) * f };
+}
+function niceMg(gw, h) { const v = niceUm(gw, h); return { ph: v.ph / MG, ex: v.ex / MG, it: Math.max(v.ph, v.ex - 50) / MG }; }
+function renderNICE(p, out) {
+  if (p.h === null) { out.innerHTML = '<p class="note">Συμπλήρωσε την ηλικία του νεογνού.</p>'; drawNICE(p, null); return; }
+  const h = p.h, v = niceMg(p.gw, h), has = !isNaN(p.tsb);
+  const rate = has && p.prev ? (p.tsb - p.prev.tsb) * MG / p.prev.dh : null;
+  let html = "";
+  if (has) {
+    const t = p.tsb; let cls, head, sub = "";
+    if (t >= v.ex) { cls = "s3"; head = "Στο όριο αφαιμαξομετάγγισης ή πάνω"; sub = "Αφαιμαξομετάγγιση διπλού όγκου, εκτός αν η TSB πέσει κάτω από το όριο όσο ετοιμάζεται. Συνεχής εντατικοποιημένη φωτοθεραπεία στο μεταξύ."; }
+    else if (t >= v.ph && (t >= v.it || (rate !== null && rate > 8.5))) { cls = "s2"; head = "Εντατικοποιημένη φωτοθεραπεία"; sub = t >= v.it ? "Λιγότερο από 50 μmol/L κάτω από το όριο αφαιμαξομετάγγισης (NICE 1.4.9)." : "Άνοδος >8.5 μmol/L/ώρα (NICE 1.4.9)."; }
+    else if (t >= v.ph) { cls = "s1"; head = "Φωτοθεραπεία"; sub = "Πάνω από το όριο κατά " + u(t - v.ph, true) + " " + uname() + "."; }
+    else {
+      cls = "s0"; const d = v.ph - t; head = "Κάτω από το όριο φωτοθεραπείας κατά " + u(d, true) + " " + uname();
+      if (p.gw >= 38 && h > 24) sub = d * MG <= 50 ? "Επανάληψη μέτρησης εντός 18 ωρών αν υπάρχουν παράγοντες κινδύνου για ίκτερο (αδελφός που χρειάστηκε φωτοθεραπεία, αποκλειστικός θηλασμός), αλλιώς εντός 24 ωρών (NICE 1.4.1)." : "Δεν χρειάζεται ρουτίνα επανάληψη μέτρησης (NICE 1.4.2).";
+    }
+    html += '<div class="st ' + cls + '">' + head + "<small>" + sub + "</small></div>";
+  }
+  html += '<div class="grid">' +
+    '<div class="k"><span class="dot" style="background:var(--ph)"></span>Όριο φωτοθεραπείας</div><div class="v">' + u(v.ph) + "</div>" +
+    '<div class="k"><span class="dot" style="background:var(--esc)"></span>Όριο εντατικοποίησης</div><div class="v">' + u(v.it) + "</div>" +
+    '<div class="k"><span class="dot" style="background:var(--ex)"></span>Όριο αφαιμαξομετάγγισης</div><div class="v">' + u(v.ex) + "</div></div>";
+  const notes = [];
+  notes.push("Ηλικία " + fmtAge(h) + ". NICE CG98, καμπύλη " + (p.gw >= 38 ? "≥38" : p.gw) + " εβδ.");
+  if (has && p.tsb >= v.ph) {
+    notes.push("TSB 4–6 ώρες μετά την έναρξη, μετά κάθε 6–12 ώρες όσο είναι σταθερή ή πέφτει (1.4.4).");
+    notes.push("Διακοπή όταν η TSB πέσει τουλάχιστον 50 μmol/L κάτω από το όριο φωτοθεραπείας (1.4.5), δηλαδή στα " + u(v.ph - 50 / MG) + " για αυτή την ώρα. Έλεγχος για rebound 12–18 ώρες μετά τη διακοπή (1.4.6).");
+  }
+  if (has && p.gw >= 37 && p.tsb * MG > 340) notes.push('<span class="warn">TSB &gt;340 μmol/L σε ΗΚ ≥37 εβδ.: αυξημένος κίνδυνος πυρηνικού ίκτερου (1.5.1).</span>');
+  if (rate !== null) notes.push("Ρυθμός ανόδου " + rate.toFixed(1) + " μmol/L/ώρα (" + (rate / MG).toFixed(2) + " mg/dL/ώρα)" + (rate > 8.5 ? ' <span class="warn">&gt;8.5: αυξημένος κίνδυνος πυρηνικού ίκτερου (1.5.1). Σε αιμολυτική νόσο Rh ή ABO με συνεχιζόμενη άνοδο, IVIG 500 mg/kg σε 4 ώρες (1.8.1).</span>' : "."));
+  notes.push("Ολική χολερυθρίνη, χωρίς αφαίρεση της άμεσης (1.3.6). Η NICE δεν χρησιμοποιεί τον λόγο χολερυθρίνης/αλβουμίνης (1.3.5).");
+  html += '<ul class="a">' + notes.map(n => "<li>" + n + "</li>").join("") + "</ul>";
+  out.innerHTML = html;
+  drawNICE(p, has ? { h, t: p.tsb } : { h, t: null });
+}
+function drawNICE(p, pt) {
+  $("chartCard").classList.remove("hidden");
+  const maxH = win(pt);
+  const exMax = niceMg(p.gw, maxH).ex;
+  const maxY = Math.ceil((Math.max(exMax, pt && pt.t ? pt.t : 0) + 1) / 5) * 5;
+  const g = axes(maxH, maxY, 5);
+  let s = g.s;
+  s += '<path d="' + path(h => niceMg(p.gw, h).ph, maxH, g.X, g.Y) + '" fill="none" stroke="#1f6fd1" stroke-width="2.6"/>';
+  s += '<path d="' + path(h => niceMg(p.gw, h).it, maxH, g.X, g.Y) + '" fill="none" stroke="#c96a12" stroke-width="2.2" stroke-dasharray="7 5"/>';
+  s += '<path d="' + path(h => niceMg(p.gw, h).ex, maxH, g.X, g.Y) + '" fill="none" stroke="#b3261e" stroke-width="2.6"/>';
+  s += point(pt, g.X, g.Y, maxH, maxY);
+  $("chart").innerHTML = s;
+  $("leg").innerHTML = '<span><i style="border-color:#1f6fd1"></i>Φωτοθεραπεία</span><span><i style="border-color:#c96a12;border-top-style:dashed"></i>Εντατικοποίηση</span><span><i style="border-color:#b3261e"></i>Αφαιμαξομετάγγιση</span><span>(' + uname() + ")</span>";
+}
+
 /* ---------- Γράφημα ---------- */
 const W = 420, H = 300, L = 40, R = 12, T = 12, B = 34;
 function axes(maxH, maxY, step) {
@@ -511,6 +580,7 @@ segInit("unitSeg", "unit", () => {
   lastUnit = state.unit;
   $("tsb").placeholder = state.unit === "um" ? "π.χ. 243" : "π.χ. 14.2"; });
 segInit("winSeg", "win");
+segInit("guideSeg", "guide");
 for (const el of document.querySelectorAll("#f input")) { el.addEventListener("input", render); el.addEventListener("change", render); }
 render();
 if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost")) navigator.serviceWorker.register("sw.js").catch(() => {});
